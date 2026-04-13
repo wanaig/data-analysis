@@ -30,7 +30,7 @@ func Load() (*Config, error) {
 
 	return &Config{
 		ServerPort:       getEnv("SERVER_PORT", "8080"),
-		PostgresDSN:      getEnv("POSTGRES_DSN", "host=127.0.0.1 user=postgres password=postgres dbname=data_analysis port=5432 sslmode=disable TimeZone=Asia/Shanghai"),
+		PostgresDSN:      getEnv("POSTGRES_DSN", "host=127.0.0.1 user=postgres password=123456 dbname=data_analysis port=5432 sslmode=disable TimeZone=Asia/Shanghai"),
 		Timezone:         location,
 		GlucoseHigh:      getEnvFloat("GLUCOSE_HIGH_THRESHOLD", 10.0),
 		GlucoseLow:       getEnvFloat("GLUCOSE_LOW_THRESHOLD", 3.9),
